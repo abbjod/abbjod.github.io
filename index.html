@@ -3,179 +3,344 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>แอบจด: จดรายจ่ายจากสลิป อ่านในมือถือคุณ</title>
-<meta name="description" content="แอบจด จดรายรับรายจ่ายจากสลิปโอนเงินให้เอง อ่านสลิปในมือถือ ไม่ต้องสมัครบัญชี ไม่มีโฆษณา ใช้ฟรีได้ Pro เดือนละ 29 บาท">
-<meta property="og:title" content="แอบจด: จดรายจ่ายจากสลิป">
-<meta property="og:description" content="โอนเงินตามปกติ รายการขึ้นเอง อ่านในมือถือคุณ ไม่ต้องสมัคร ไม่มีโฆษณา">
+<title>แอบจด: จดรายจ่ายจากสลิป ข้อมูลไม่ออกจากมือถือ</title>
+<meta name="description" content="แอบจด แอปจดรายรับรายจ่ายจากสลิป อ่านสลิปในมือถือของคุณ ไม่ต้องสมัครบัญชี ไม่มีโฆษณา บอกว่าใช้ได้อีกวันละเท่าไหร่ ใช้ฟรีได้ Pro เดือนละ 29 บาท">
+<link rel="canonical" href="https://abbjod.com/">
+<link rel="icon" href="/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<meta name="theme-color" content="#0e7a55">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abbjod.com/">
+<meta property="og:title" content="แอบจด: โอนแล้ว แอปจดให้เอง ข้อมูลไม่ออกจากมือถือ">
+<meta property="og:description" content="อ่านสลิปในมือถือของคุณ ไม่ต้องสมัครบัญชี ไม่มีโฆษณา บอกว่าใช้ได้อีกวันละเท่าไหร่ ใช้ฟรีได้ Pro เดือนละ 29 บาท">
+<meta property="og:image" content="https://abbjod.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="th_TH">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&family=Kanit:wght@500;600&display=swap">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "แอบจด (ABBJOD)",
-  "alternateName": "ABBJOD",
-  "applicationCategory": "FinanceApplication",
-  "operatingSystem": "Android",
-  "inLanguage": "th",
-  "description": "แอปจดรายรับรายจ่ายจากสลิปโอนเงิน อ่านสลิปในมือถือ รายการเงินเก็บในเครื่อง ไม่ต้องสมัครบัญชี ไม่มีโฆษณา",
-  "offers": [
-    {"@type": "Offer", "name": "ฟรี", "price": "0", "priceCurrency": "THB"},
-    {"@type": "Offer", "name": "Pro รายเดือน", "price": "29", "priceCurrency": "THB"},
-    {"@type": "Offer", "name": "Pro รายปี", "price": "290", "priceCurrency": "THB"}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "แอบจดเก็บข้อมูลการเงินของฉันไว้ที่ไหน",
-     "acceptedAnswer": {"@type": "Answer", "text": "รายการเงินเก็บในเครื่องของคุณ ไม่ส่งออกไปไหน สลิปอ่านในมือถือและแอปไม่เก็บรูปสลิป ถ้าเปิดใช้หลายเครื่อง ไฟล์จะอยู่ใน Google Drive ของคุณเอง"}},
-    {"@type": "Question", "name": "ต้องสมัครบัญชีไหม",
-     "acceptedAnswer": {"@type": "Answer", "text": "ไม่ต้อง เปิดแอปแล้วใช้ได้เลย เข้าสู่ระบบ Google เฉพาะตอนอยากทดลอง Pro หรือใช้หลายเครื่อง"}},
-    {"@type": "Question", "name": "ฟรีกับ Pro ต่างกันอย่างไร",
-     "acceptedAnswer": {"@type": "Answer", "text": "ฟรี: จดเอง สแกนสลิปเองไม่จำกัด อ่านสลิปอัตโนมัติ 30 ใบต่อเดือน งบ บิล ปุ่มลัด ส่งออก Excel  Pro เดือนละ 29 บาทหรือปีละ 290 บาท: อ่านสลิปอัตโนมัติไม่จำกัด สแกนทั้งอัลบั้ม รับรายการจากแจ้งเตือนธนาคารและบัตร ใช้หลายเครื่อง สำรองอัตโนมัติ"}},
-    {"@type": "Question", "name": "มีโฆษณาไหม",
-     "acceptedAnswer": {"@type": "Answer", "text": "ไม่มีโฆษณา ทั้งรุ่นฟรีและ Pro"}}
-  ]
-}
-</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
 <style>
+/* Layout: receipt-paper app look. Split hero text|phone, privacy band, feature gallery of real screens, pricing cards. One font only. */
 :root{
-  --paper:#fbfaf6; --sheet:#ffffff; --rule:#e6e9ef; --margin:#e9b9b4;
-  --ink:#1f2a3a; --muted:#5b6574; --blue:#1d4f91; --blue-soft:#e6eef9;
-  --gold:#a8730c; --gold-soft:#fbf1dc; --line:#d9dee6;
-  --f-display:"Kanit","IBM Plex Sans Thai",system-ui,sans-serif;
-  --f-body:"IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light;
+  --bg:#ecebe6; --card:#ffffff; --ink:#1c1c1a; --mu:#5f5e58; --line:#d8d6cf; --dot:#b9b8b1;
+  --ac:#0e7a55; --acTx:#ffffff; --acSoft:#dcefe6; --margin:#d9534f; --paper:#fffdf6; --rule:#e9e6dc;
+  --warn:#9a6a00; --warnSoft:#fbf1dc; --phone:#1c1c1a;
+  --f:"IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
-@media (prefers-color-scheme: dark){:root{
-  --paper:#161a21; --sheet:#1d222b; --rule:#232933; --margin:#5a3431;
-  --ink:#e6e9ef; --muted:#a3abb8; --blue:#8db6ee; --blue-soft:#1f2c40;
-  --gold:#e3b04f; --gold-soft:#33291a; --line:#323a46; color-scheme:dark}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111318; --card:#1d2029; --ink:#eef1f6; --mu:#a6abb5; --line:#30343e; --dot:#3a3f4a;
+  --ac:#34d399; --acTx:#0b1f17; --acSoft:#163127; --margin:#a8504c; --paper:#1d2029; --rule:#262a33;
+  --warn:#e3b04f; --warnSoft:#33291a; --phone:#05070a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111318; --card:#1d2029; --ink:#eef1f6; --mu:#a6abb5; --line:#30343e; --dot:#3a3f4a;
+  --ac:#34d399; --acTx:#0b1f17; --acSoft:#163127; --margin:#a8504c; --paper:#1d2029; --rule:#262a33;
+  --warn:#e3b04f; --warnSoft:#33291a; --phone:#05070a; color-scheme:dark}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.75;
-  background-image:repeating-linear-gradient(to bottom,transparent 0 33px,var(--rule) 33px 34px)}
-.wrap{max-width:880px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
-header{padding-block:calc(env(safe-area-inset-top,0px) + 40px) 28px;border-bottom:2px solid var(--margin)}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--f-display);font-weight:600;font-size:22px;color:var(--blue)}
-.coin{width:44px;height:44px;border-radius:50%;background:var(--gold-soft);border:2px solid var(--gold);display:grid;place-items:center}
-.coin svg{width:22px;height:22px}
-h1{font-family:var(--f-display);font-weight:600;font-size:clamp(30px,6vw,46px);line-height:1.25;margin:22px 0 10px;text-wrap:balance}
-h2{font-family:var(--f-display);font-weight:600;font-size:clamp(23px,4vw,29px);line-height:1.3;margin:0 0 10px;color:var(--blue)}
-h3{font-family:var(--f-display);font-weight:500;font-size:19px;margin:0 0 4px}
-p{margin:0 0 12px;max-width:64ch}
-.lead{font-size:19px}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--blue);color:var(--sheet);text-decoration:none;font-weight:600;min-height:48px}
-.btn.alt{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
-.note{font-size:14px;color:var(--muted)}
-section{padding-block:40px 4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
-.card{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.card p{margin:0;font-size:16px}
-table{border-collapse:collapse;width:100%;background:var(--sheet);font-size:16px}
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
-th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--paper);font-size:14px;color:var(--muted)}
-tr:last-child td{border-bottom:0}
-td:nth-child(n+2),th:nth-child(n+2){text-align:center;white-space:nowrap}
-details{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--ac)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+h1,h2,h3{font-family:var(--f);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.6vw,56px);line-height:1.2;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.8vw,36px);line-height:1.3}
+h3{font-size:19px;font-weight:600;line-height:1.4}
+p{margin:0 0 12px;max-width:62ch}
+.mu{color:var(--mu)}
+.num{font-variant-numeric:tabular-nums}
+.eyebrow{font-size:15px;font-weight:600;color:var(--ac);letter-spacing:.02em;margin-bottom:6px}
+
+.mock{background:var(--warnSoft);border-bottom:1px solid var(--warn);font-size:15px}
+.mock .wrap{padding-block:8px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.mock b{color:var(--warn)}
+
+.nav .wrap{display:flex;align-items:center;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:var(--ink);text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:10px}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:16px}
+.nav nav a{text-decoration:none;color:var(--ink)}
+@media (max-width:700px){.nav nav a.opt{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:12px;background:var(--ac);color:var(--acTx);text-decoration:none;font:600 17px/1.3 var(--f);min-height:50px;border:0;cursor:pointer}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.soon{background:var(--card);color:var(--ink);border:1.5px dashed var(--mu);cursor:default}
+.btn.soon small{font-weight:400;color:var(--mu);font-size:15px}
+
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:28px 56px}
+.hero .lead{font-size:19px;margin-top:16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:15px;white-space:nowrap}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:30px}}
+
+.phone{width:min(100%,290px);margin:0 auto;background:var(--phone);border-radius:36px;padding:9px;box-shadow:0 20px 44px rgba(28,28,26,.18)}
+.phone img{display:block;width:100%;height:auto;border-radius:28px;background:var(--card)}
+.cap{font-size:15px;color:var(--mu);text-align:center;margin:10px 0 0}
+
+section{padding-block:64px 8px}
+.head{margin-bottom:26px;max-width:720px}
+.head p{margin-top:8px}
+
+/* privacy */
+.priv{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:32px clamp(18px,4vw,40px);position:relative;overflow:hidden;
+  background-image:repeating-linear-gradient(to bottom,transparent 0 35px,var(--rule) 35px 36px)}
+.priv::before{content:"";position:absolute;top:0;bottom:0;left:clamp(10px,2.4vw,24px);width:2px;background:var(--margin);opacity:.7}
+.priv-in{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:start}
+@media (max-width:860px){.priv-in{grid-template-columns:1fr}}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+@media (max-width:600px){.points{grid-template-columns:1fr}}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.pt h3{display:flex;align-items:center;gap:10px}
+.pt svg{width:26px;height:26px;flex:none;color:var(--ac)}
+.pt p{margin:6px 0 0;font-size:16px;color:var(--mu)}
+.out{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.out h3{font-size:17px}
+.out ul{margin:8px 0 0;padding-left:20px;font-size:16px}
+.out li{margin-bottom:4px}
+.out .no{margin-top:10px;font-size:16px;font-weight:600;color:var(--ac)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;min-width:0}
+.steps h3::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--acTx);font-weight:700;font-size:15px;margin-right:10px;vertical-align:2px}
+.steps p{font-size:16px;color:var(--mu);margin:6px 0 0}
+.steps .phone{width:min(100%,250px);margin-top:16px;border-radius:32px;padding:8px}
+.steps .phone img{border-radius:25px}
+@media (max-width:760px){.steps{grid-template-columns:1fr;gap:40px}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:760px){.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)))}
+  .gal .f{flex:0 0 72%;scroll-snap-align:start}}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.f img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);aspect-ratio:390/560;object-fit:cover;object-position:bottom}
+.f img.top{object-position:top}
+.f h3{font-size:17px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.f p{font-size:15px;color:var(--mu);margin:0}
+.pro{font-size:12px;font-weight:700;color:var(--warn);background:var(--warnSoft);border-radius:6px;padding:0 6px;white-space:nowrap}
+.hint{font-size:15px;color:var(--mu);margin-top:10px}
+@media (min-width:761px){.hint{display:none}}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+@media (max-width:760px){.more{grid-template-columns:1fr}}
+.more div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.more p{font-size:15px;color:var(--mu);margin:4px 0 0}
+
+.tab-img{display:block;width:100%;height:auto;border:9px solid var(--phone);border-radius:24px;box-shadow:0 20px 44px rgba(28,28,26,.18);background:var(--card)}
+
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media (max-width:900px){.who{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.who{grid-template-columns:1fr}}
+.who div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.who p{font-size:16px;margin:4px 0 0;color:var(--mu)}
+
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:840px}
+@media (max-width:640px){.plans{grid-template-columns:1fr}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.plan.p2{border:2px solid var(--ac)}
+.price{font-size:38px;font-weight:700;line-height:1.2;margin-top:4px}
+.price small{font-size:16px;font-weight:500;color:var(--mu)}
+.plan ul{padding:0;margin:14px 0 0;list-style:none}
+.plan li{padding:7px 0 7px 28px;position:relative;border-top:1px solid var(--line);font-size:16px}
+.plan li::before{content:"";position:absolute;left:4px;top:16px;width:12px;height:7px;border-left:2.5px solid var(--ac);border-bottom:2.5px solid var(--ac);transform:rotate(-45deg)}
+
+.join{background:var(--ac);color:var(--acTx);border-radius:18px;padding:26px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.join h2{color:var(--acTx)}
+.join p{margin:6px 0 0;opacity:.92}
+.mail{background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px;font-weight:600;user-select:all}
+.join .btn{background:var(--card);color:var(--ink)}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px;max-width:840px}
 summary{cursor:pointer;font-weight:600;min-height:32px}
-details p{margin:10px 0 2px}
-.privacy{background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:16px 20px}
-ol.steps{padding-left:22px;margin:6px 0 0}
-footer{margin-top:48px;padding-block:24px calc(env(safe-area-inset-bottom,0px) + 32px);border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-footer a{color:var(--muted)}
-a{color:var(--blue)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+details p{margin:8px 0 2px;font-size:16px}
+.ph{background:var(--warnSoft);border:1px dashed var(--warn);padding:0 6px;border-radius:6px}
+
+footer{margin-top:64px;border-top:1px solid var(--line);font-size:15px;color:var(--mu)}
+footer .wrap{padding-block:24px calc(env(safe-area-inset-bottom,0px) + 32px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+footer a{color:var(--mu)}
+footer img{width:28px;height:28px;border-radius:7px}
+
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 0;padding:0;list-style:none;max-width:560px}
+.proof li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;min-width:0}
+.proof b{font-size:15px;line-height:1.4}
+.proof span{font-size:13.5px;color:var(--mu)}
+@media (max-width:480px){.proof{grid-template-columns:1fr}}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:760px){.pains{grid-template-columns:1fr}}
+.pains div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.pains .q{font-size:18px;font-weight:600;margin-bottom:8px}
+.pains p:last-child{font-size:16px;color:var(--mu);margin:0}
+.try{margin:8px 0 0;font-size:15px;color:var(--mu)}
+.jsteps{margin:10px 0 0;padding-left:22px;font-size:16px}
+.jsteps li{margin-bottom:2px}
+.sticky{display:none}
+@media (max-width:700px){
+  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;justify-content:center;align-items:center;min-height:52px;
+    padding:8px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+    background:var(--ac);color:var(--acTx);font-weight:700;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.12)}
+  footer .wrap{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 90px)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"แอบจด (ABBJOD)","operatingSystem":"Android","applicationCategory":"FinanceApplication","inLanguage":"th","url":"https://abbjod.com/","offers":[{"@type":"Offer","price":"0","priceCurrency":"THB"},{"@type":"Offer","name":"Pro รายเดือน","price":"29","priceCurrency":"THB"},{"@type":"Offer","name":"Pro รายปี","price":"290","priceCurrency":"THB"}]}
+</script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="brand"><span class="coin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 4l5 5L9 20H4v-5L15 4z"/></svg></span>แอบจด</div>
-    <h1>โอนเงินตามปกติ รายการขึ้นเอง</h1>
-    <p class="lead">แอบจดอ่านสลิปโอนเงินแล้วจดรายจ่ายให้ บอกว่าเดือนนี้ใช้ไปเท่าไหร่ และใช้ได้อีกวันละเท่าไหร่จนเงินเดือนออก อ่านในมือถือคุณ ไม่ต้องสมัครบัญชี ไม่มีโฆษณา</p>
+
+<div class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="" width="40" height="40">แอบจด</a>
+  <nav><a class="opt" href="#privacy">ความเป็นส่วนตัว</a><a class="opt" href="#features">ฟีเจอร์</a><a href="#price">ราคา</a><a href="#faq">คำถาม</a></nav>
+</div></div>
+
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="eyebrow">แอปจดรายรับรายจ่ายจากสลิป</div>
+    <h1>โอนแล้ว แอปจดให้เอง<br>ข้อมูลไม่ออกจากมือถือ</h1>
+    <p class="lead">แอบจดอ่านสลิปในเครื่องของคุณ จดยอด ร้าน และหมวดให้ แล้วบอกว่าเดือนนี้ใช้ไปเท่าไหร่ เหลือใช้ได้อีกวันละเท่าไหร่ ไม่ต้องสมัครบัญชี ไม่มีโฆษณา</p>
     <div class="cta">
-      <a class="btn" href="[ลิงก์ Google Play]">ดาวน์โหลดบน Google Play</a>
-      <a class="btn alt" href="#faq">คำถามที่พบบ่อย</a>
+      <a class="btn" href="#join">สมัครทดสอบก่อนใคร</a>
+      <a class="btn line" href="#how">ดูวิธีทำงาน</a>
     </div>
-    <p class="note" style="margin-top:12px">ตอนนี้มีบน Android · iPhone กำลังทำ</p>
+    <ul class="proof"><li><b>ไม่มีเน็ตก็อ่านสลิปได้</b><span>เพราะอ่านในเครื่อง</span></li><li><b>ใช้ฟรีได้ตลอด</b><span>Pro เดือนละ 29 บาท</span></li><li><b>ไม่มีโฆษณา</b><span>ทั้งฟรีและ Pro</span></li></ul>
+    <p class="mu" style="margin-top:14px;font-size:15px">เปิดให้โหลดบน Google Play เร็ว ๆ นี้ · iPhone กำลังทำ</p>
   </div>
-</header>
+  <div><div class="phone"><img src="img/home.webp" alt="หน้าแรกของแอปแอบจด แสดงยอดใช้ไปเดือนนี้แยกหมวด" width="390" height="844"></div><p class="cap">ภาพจากแอปจริง ข้อมูลตัวอย่าง</p></div>
+</div></div>
 
-<main class="wrap">
-  <section>
-    <h2>แอบจดทำอะไรได้บ้าง</h2>
-    <div class="grid">
-      <div class="card"><h3>อ่านสลิปให้เอง</h3><p>ยอด วันเวลา ผู้รับ ลงรายการให้ กันรายการซ้ำด้วยเลขอ้างอิงบนสลิป</p></div>
-      <div class="card"><h3>ใช้ได้อีกวันละเท่าไหร่</h3><p>นับรอบเดือนตามวันเงินเดือนออก เช่น วันที่ 25 พร้อมงบรายหมวด</p></div>
-      <div class="card"><h3>เงินร้าน เงินบ้าน ไม่ปนกัน</h3><p>แยกกลุ่มเงินส่วนตัว ร้าน และเงินรอเบิก ส่งออก Excel ได้ฟรี</p></div>
-      <div class="card"><h3>จดเงินสดใน 3 แตะ</h3><p>พิมพ์เป็นประโยค เช่น "กับข้าว 120" แล้วบันทึก</p></div>
-      <div class="card"><h3>ไม่ลืมจ่ายบิล</h3><p>บิลประจำและผ่อนมีงวด เตือนก่อนถึงวันจ่าย 3 วัน</p></div>
-      <div class="card"><h3>ดูยอดจากหน้าจอหลัก</h3><p>ปุ่มลัดหลายแบบ ซ่อนยอดได้ในแตะเดียว ล็อกแอปด้วยรหัสหรือลายนิ้วมือ</p></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="privacy">
-      <h2>ข้อมูลของคุณอยู่ที่ไหน</h2>
-      <p>รายการเงินเก็บในเครื่องของคุณ ไม่ส่งออกไปไหน สลิปอ่านในมือถือ แอปไม่เก็บรูปสลิป ผู้พัฒนามองไม่เห็นรายการของคุณ</p>
-      <p>บัญชี Google ใช้จำวันเริ่มทดลองเท่านั้น ถ้าเปิดใช้หลายเครื่อง ไฟล์จะอยู่ใน Google Drive ของคุณเอง</p>
-      <p style="margin:0"><a href="[ลิงก์นโยบายความเป็นส่วนตัว]">อ่านนโยบายความเป็นส่วนตัว</a></p>
-    </div>
-  </section>
-
-  <section>
-    <h2>ฟรีกับ Pro</h2>
-    <p>ใช้ฟรีได้ตลอด ไม่มีโฆษณา Pro สำหรับคนที่อยากให้แอปทำให้เองทั้งหมด</p>
-    <div class="tbl"><table>
-      <thead><tr><th>ฟีเจอร์</th><th>ฟรี</th><th>Pro</th></tr></thead>
-      <tbody>
-        <tr><td>จดเอง สแกนสลิปเองทีละใบ</td><td>ไม่จำกัด</td><td>ไม่จำกัด</td></tr>
-        <tr><td>อ่านสลิปอัตโนมัติ</td><td>30 ใบ/เดือน</td><td>ไม่จำกัด</td></tr>
-        <tr><td>งบ บิลประจำ ปุ่มลัด ล็อกแอป ส่งออก Excel</td><td>มี</td><td>มี</td></tr>
-        <tr><td>กลุ่มเงิน</td><td>ส่วนตัว + 1</td><td>สูงสุด 4</td></tr>
-        <tr><td>สแกนสลิปย้อนหลังทั้งอัลบั้ม</td><td>–</td><td>มี</td></tr>
-        <tr><td>รับรายการจากแจ้งเตือนธนาคารและบัตร</td><td>–</td><td>มี</td></tr>
-        <tr><td>ใช้หลายเครื่อง และสำรองอัตโนมัติไป Google Drive</td><td>–</td><td>มี</td></tr>
-        <tr><td>ราคา</td><td>0 บาท</td><td>29 บาท/เดือน<br>290 บาท/ปี</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note" style="margin-top:10px">เข้าสู่ระบบ Google เพื่อทดลอง Pro ฟรี 22 วัน ไม่ต้องผูกบัตร หมดทดลองแล้วใช้ฟรีต่อได้ ข้อมูลอยู่ครบ</p>
-  </section>
-
-  <section id="faq">
-    <h2>คำถามที่พบบ่อย</h2>
-    <details><summary>อ่านสลิปธนาคารไหนได้บ้าง</summary><p>[รายชื่อธนาคารและกระเป๋าเงินที่อ่านได้จริง] เราเพิ่มรูปแบบใหม่จากสลิปจริงเท่านั้น ถ้าธนาคารของคุณยังอ่านไม่ได้ ส่งตัวอย่างมาที่อีเมลด้านล่างได้</p></details>
-    <details><summary>ต้องสมัครบัญชีไหม</summary><p>ไม่ต้อง เปิดแอปแล้วใช้ได้เลย เข้าสู่ระบบ Google เฉพาะตอนอยากทดลอง Pro หรือใช้หลายเครื่อง</p></details>
-    <details><summary>ใช้ตอนไม่มีเน็ตได้ไหม</summary><p>จดและอ่านสลิปได้ เพราะทำในเครื่อง ส่วนการใช้หลายเครื่องจะซิงก์เมื่อกลับมาออนไลน์</p></details>
-    <details><summary>มีโฆษณาไหม</summary><p>ไม่มี ทั้งรุ่นฟรีและ Pro</p></details>
-    <details><summary>เปลี่ยนมือถือแล้วข้อมูลหายไหม</summary><p>รุ่นฟรีสำรองเป็นไฟล์แล้วนำเข้าเครื่องใหม่ได้ Pro สำรองไป Google Drive ของคุณให้อัตโนมัติ</p></details>
-    <details><summary>ยกเลิก Pro อย่างไร</summary><p>ยกเลิกได้ใน Google Play &gt; การชำระเงินและการสมัครใช้บริการ หลังยกเลิกยังใช้รุ่นฟรีต่อได้ ข้อมูลอยู่ครบ</p></details>
-    <details><summary>แอบจดเกี่ยวข้องกับธนาคารไหม</summary><p>ไม่เกี่ยวข้องกับธนาคารใด แอบจดเป็นแอปที่ช่วยจดและสรุปรายจ่าย ไม่ใช่คำแนะนำทางการเงิน</p></details>
-  </section>
-
-  <section id="delete">
-    <h2>ลบบัญชีและข้อมูล</h2>
-    <p>รายการเงินอยู่ในเครื่องของคุณ ลบแอปแล้วข้อมูลในเครื่องหายไปด้วย ถ้าเคยเข้าสู่ระบบ Google เราเก็บไว้เพียงรหัสบัญชีและวันเริ่มทดลอง ลบได้ดังนี้</p>
-    <ol class="steps">
-      <li>ในแอป ไปที่ ตั้งค่า &gt; ลบบัญชีและข้อมูล แล้วยืนยัน</li>
-      <li>หรือส่งอีเมลจากบัญชี Google ที่ใช้ มาที่ hello@abbjod.com หัวข้อ "ขอลบบัญชี" เราจะลบภายใน 30 วัน</li>
-      <li>ไฟล์ซิงก์และไฟล์สำรองใน Google Drive ของคุณ ลบเองได้ที่การตั้งค่า Google Drive &gt; จัดการแอป</li>
-    </ol>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    แอบจด (ABBJOD) · ติดต่อ hello@abbjod.com · <a href="[ลิงก์นโยบายความเป็นส่วนตัว]">นโยบายความเป็นส่วนตัว</a> · <a href="#delete">ลบบัญชี</a>
+<section id="pain"><div class="wrap">
+  <div class="head"><div class="eyebrow">ถ้าคุณเคยเป็นแบบนี้</div><h2>แอบจดทำมาเพื่อแก้ 3 เรื่องนี้</h2></div>
+  <div class="pains">
+    <div><p class="q">"สลิปเต็มเครื่อง แต่ไม่เคยรวมยอดเลย"</p><p>เลือกทั้งอัลบั้มสลิปครั้งเดียว แอปอ่านและจดย้อนหลังให้ กันจดซ้ำด้วยเลขอ้างอิงบนสลิป</p></div>
+    <div><p class="q">"กลางเดือนก็ไม่รู้แล้วว่าเหลือเท่าไหร่"</p><p>หน้าแรกบอกว่าใช้ได้อีกวันละกี่บาทจนถึงรอบเงินออก ไม่ต้องคิดเลขเอง</p></div>
+    <div><p class="q">"ไม่อยากส่งสลิปให้แอปไหนอ่าน"</p><p>แอบจดอ่านสลิปในมือถือ ไม่ต้องสมัคร ผู้พัฒนาไม่เห็นยอดเงินของคุณ</p></div>
   </div>
-</footer>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="priv"><div class="priv-in">
+    <div>
+      <div class="eyebrow">จุดเด่นของแอบจด</div>
+      <h2>ทำทุกอย่างในเครื่อง เป็นส่วนตัวตั้งแต่ต้น</h2>
+      <div class="points">
+        <div class="pt"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>อ่านสลิปในมือถือ</h3><p>ตัวอ่านสลิปทำงานบนเครื่องของคุณ ไม่ส่งรูปสลิปไปให้ AI หรือเซิร์ฟเวอร์ใดอ่าน และแอปไม่เก็บรูปสลิปไว้</p></div>
+        <div class="pt"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>ผู้พัฒนามองไม่เห็น</h3><p>ยอดเงิน ชื่อร้าน และชื่อผู้รับ เก็บอยู่ในเครื่องของคุณ ผู้พัฒนาไม่มีสำเนารายการเงินของคุณ</p></div>
+        <div class="pt"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/></svg>ไม่ต้องสมัครบัญชี</h3><p>เปิดแอปแล้วใช้ได้เลย เข้าสู่ระบบ Google เฉพาะตอนทดลอง Pro หรือใช้หลายเครื่อง</p></div>
+        <div class="pt"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>ไม่มีโฆษณา</h3><p>ทั้งรุ่นฟรีและ Pro ไม่มีโฆษณา และไม่มีตัวติดตามเพื่อการโฆษณาในแอป</p></div>
+      </div>
+      <div class="out">
+        <h3>สิ่งที่ออกจากเครื่อง มีเท่านี้</h3>
+        <ul>
+          <li>ไฟล์ซิงก์และไฟล์สำรอง เมื่อใช้หลายเครื่อง เก็บใน Google Drive ของคุณเอง ในส่วนที่เฉพาะแอปนี้เข้าถึงได้</li>
+          <li>รหัสบัญชี Google และวันเริ่มทดลอง เมื่อคุณเข้าสู่ระบบ</li>
+          <li>การซื้อ Pro ผ่าน Google Play</li>
+          <li>สถิติการใช้งานแบบไม่ระบุตัวตนวันละครั้ง เช่น รุ่นแอปและขนาดจอ เพื่อพัฒนาแอป ปิดได้ในตั้งค่า</li>
+          <li>เรื่องที่คุณกดส่งแจ้งปัญหาเอง</li>
+        </ul>
+        <p class="no">ไม่มีรูปสลิป ยอดเงิน ชื่อร้าน หรือชื่อผู้รับอยู่ในรายการนี้</p>
+        <p class="try">ลองพิสูจน์เองได้: ปิดเน็ตแล้วสแกนสลิป แอปยังอ่านและจดได้ตามปกติ</p>
+      </div>
+    </div>
+    <div><div class="phone"><img loading="lazy" src="img/set2.webp" alt="หน้าตั้งค่า ท้ายหน้าเขียนว่า สลิปอ่านในเครื่องนี้ รูปไม่ออกจากเครื่อง" width="390" height="844"></div><p class="cap">ท้ายหน้าตั้งค่าในแอป</p></div>
+  </div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="head"><div class="eyebrow">ใช้งานอย่างไร</div><h2>โอนเงินตามปกติ ที่เหลือแอปจดให้</h2></div>
+  <ol class="steps">
+    <li><h3>ส่งสลิปเข้าแอป</h3><p>สแกนสลิปทีละใบ เลือกทั้งอัลบั้มของแอปธนาคาร หรือจดเองก็ได้</p><div class="phone"><img loading="lazy" src="img/add.webp" alt="เมนูเพิ่มรายการ สแกนสลิป จดเอง เลือกทั้งอัลบั้ม เลือกจาก Google Photos สแกนทั้งแกลเลอรี" width="390" height="844"></div></li>
+    <li><h3>ตรวจก่อนบันทึก</h3><p>รายการที่ไม่แน่ใจ เช่น เงินเข้าหรือรายการบัตร จะรอให้คุณกดยืนยันก่อน ไม่บันทึกเอง</p><div class="phone"><img loading="lazy" src="img/pend-home.webp" alt="หน้าแรกมีกล่องรอตรวจ 2 รายการ พร้อมปุ่มยืนยัน แก้ไข ไม่บันทึก" width="390" height="844"></div></li>
+    <li><h3>ดูเงินเป็นใบเสร็จรายวัน</h3><p>ทุกวันสรุปเป็นใบเสร็จ มีเวลา ชื่อร้าน หมวด และบัญชีที่จ่าย</p><div class="phone"><img loading="lazy" src="img/list.webp" alt="หน้ารายการแบบใบเสร็จรายวัน" width="390" height="844"></div></li>
+  </ol>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="head"><div class="eyebrow">ฟีเจอร์ครบ</div><h2>ทุกหน้าจอจากแอปจริง</h2><p class="mu">ป้าย Pro คือฟีเจอร์ของแพ็กเกจ Pro นอกนั้นใช้ได้ในรุ่นฟรี</p></div>
+  <div class="gal">
+    <div class="f"><img loading="lazy" src="img/say.webp" alt="พิมพ์ กาแฟ 45 แอปแยกจำนวน หมวด และชื่อให้" width="390" height="844"><h3>พิมพ์ประโยคเดียวก็จด</h3><p>พิมพ์ "กาแฟ 45" แอปแยกยอด หมวด และชื่อรายการให้ทันที</p></div>
+    <div class="f"><img loading="lazy" class="top" src="img/cal.webp" alt="ปฏิทินรายจ่าย สีเข้มตามยอดในแต่ละวัน" width="390" height="844"><h3>ปฏิทินรายจ่าย</h3><p>วันไหนใช้เยอะเห็นจากสี แตะวันเพื่อดูใบเสร็จของวันนั้น พร้อมจุดบอกวันจ่ายบิล</p></div>
+    <div class="f"><img loading="lazy" class="top" src="img/sum.webp" alt="หน้าสรุปเดือน งบแต่ละหมวดและยอดที่เหลือ" width="390" height="844"><h3>สรุปและงบรายหมวด</h3><p>ดูได้ทั้ง 7 วัน สัปดาห์ เดือน และปี หมวดไหนใกล้เกินงบเห็นทันที</p></div>
+    <div class="f"><img loading="lazy" src="img/bills.webp" alt="บิลประจำ ค่าเช่า ค่าโทรศัพท์ ผ่อนโทรศัพท์ บอกวันครบกำหนด" width="390" height="844"><h3>บิลประจำ</h3><p>ค่าเช่า ค่าโทรศัพท์ ค่างวด บอกว่าอีกกี่วันครบกำหนด เตือนก่อนถึงวันจ่าย 3 วัน</p></div>
+    <div class="f"><img loading="lazy" src="img/accts.webp" alt="บัญชีและเงินสดของฉัน ใส่ยอดและเตือนเมื่อเหลือน้อย" width="390" height="844"><h3>เงินของฉัน</h3><p>ใส่ยอดในแต่ละบัญชีและเงินสด แอปคำนวณยอดคงเหลือให้ และเตือนเมื่อเหลือน้อย</p></div>
+    <div class="f"><img loading="lazy" src="img/edit.webp" alt="หน้าแก้รายการ เปลี่ยนยอด ผู้รับ และหมวด" width="390" height="844"><h3>แก้ไขได้ทุกรายการ</h3><p>เปลี่ยนยอด ชื่อผู้รับ หมวด หรือบันทึกช่วยจำ แอปจำหมวดของร้านนั้นไว้ใช้ครั้งต่อไป</p></div>
+    <div class="f"><img loading="lazy" src="img/auto.webp" alt="หน้ารับรายการอัตโนมัติ อ่านสลิปใหม่ให้เอง และอ่านแจ้งเตือนธนาคาร" width="390" height="844"><h3>รับรายการอัตโนมัติ <span class="pro">บางส่วน Pro</span></h3><p>อ่านสลิปใหม่ให้เอง และรับรายการจากแจ้งเตือนธนาคารและบัตร อ่านในเครื่องนี้เท่านั้น</p></div>
+    <div class="f"><img loading="lazy" src="img/font.webp" alt="หน้าเลือกฟอนต์ 5 แบบ" width="390" height="844"><h3>เลือกฟอนต์ที่อ่านสบาย</h3><p>ใช้ฟอนต์ของเครื่อง หรือเลือกฟอนต์ไทยแบบมีหัวและไม่มีหัว รวม 5 ตัวเลือก</p></div>
+    <div class="f"><img loading="lazy" src="img/data.webp" alt="จัดการและลบข้อมูล" width="390" height="844"><h3>ลบข้อมูลได้เอง</h3><p>ลบรายการที่ได้จากการสแกน ลบทั้งหมด หรือลบบัญชีและข้อมูล รวมไฟล์ใน Google Drive ได้จากในแอป</p></div>
+  </div>
+  <p class="hint">เลื่อนซ้ายขวาเพื่อดูฟีเจอร์อื่น</p>
+  <div class="more">
+    <div><h3>วิดเจ็ตหน้าจอหลัก</h3><p>ดูยอดได้โดยไม่ต้องเปิดแอป ซ่อนยอดได้ในแตะเดียว</p></div>
+    <div><h3>ล็อกแอป</h3><p>ล็อกด้วยรหัสหรือลายนิ้วมือ และซ่อนยอดเงินบนหน้าจอได้</p></div>
+    <div><h3>ส่งออก Excel</h3><p>ส่งออกรายการเป็นไฟล์ไว้ทำบัญชีหรือยื่นภาษี ใช้ได้ในรุ่นฟรี</p></div>
+    <div><h3>กลุ่มเงิน <span class="pro">Pro สูงสุด 4</span></h3><p>แยกเงินส่วนตัว เงินร้าน และเงินรอเบิก รุ่นฟรีเพิ่มได้อีก 1 กลุ่ม</p></div>
+    <div><h3>ใช้หลายเครื่อง <span class="pro">Pro</span></h3><p>ซิงก์และสำรองอัตโนมัติผ่าน Google Drive ของคุณเอง</p></div>
+    <div><h3>เพิ่มหมวดเอง <span class="pro">Pro</span></h3><p>มี 14 หมวดรายจ่ายให้แล้ว เพิ่มหมวดของคุณเองได้</p></div>
+  </div>
+</div></section>
+
+<section id="tablet"><div class="wrap">
+  <div class="head"><div class="eyebrow">แท็บเล็ตและจอพับ</div><h2>จอกว้างก็ใช้เต็มจอ</h2><p class="mu">แบ่งหลายคอลัมน์ เห็นยอด รายการ และปฏิทินพร้อมกัน หมุนจอหรือพับกลับ ข้อมูลที่กรอกค้างไว้ไม่หาย</p></div>
+  <img class="tab-img" loading="lazy" src="img/tablet.webp" alt="หน้าแรกของแอปบนแท็บเล็ต แบ่งเป็นหลายคอลัมน์" width="1194" height="834">
+  <p class="cap">ภาพจากแอปจริงบนจอกว้าง 1194 px ข้อมูลตัวอย่าง</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>เหมาะกับใคร</h2></div>
+  <div class="who">
+    <div><h3>คนเงินเดือน</h3><p>นับรอบตามวันเงินออก รู้ว่าใช้ได้อีกวันละเท่าไหร่</p></div>
+    <div><h3>คนขายของ</h3><p>แยกเงินร้านกับเงินตัวเอง ส่งออก Excel ไว้ดูกำไร</p></div>
+    <div><h3>คนใช้เงินสด</h3><p>พิมพ์ประโยคสั้น ๆ จดเสร็จในไม่กี่แตะ</p></div>
+    <div><h3>คนห่วงเรื่องข้อมูล</h3><p>ไม่อยากให้สลิปและยอดเงินไปอยู่บนเซิร์ฟเวอร์ของใคร</p></div>
+  </div>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <div class="head"><h2>ฟรีกับ Pro</h2><p class="mu">ใช้ฟรีได้ตลอด ไม่มีโฆษณาทั้งสองแบบ</p></div>
+  <div class="plans">
+    <div class="plan"><h3>ฟรี</h3><div class="price num">0 <small>บาท</small></div>
+      <ul><li>จดเอง สแกนสลิปเองไม่จำกัด</li><li>อ่านสลิปอัตโนมัติ 30 ใบต่อเดือน</li><li>ปฏิทิน สรุป งบรายหมวด</li><li>บิลประจำ ล็อกแอป วิดเจ็ต</li><li>ส่งออก Excel</li></ul></div>
+    <div class="plan p2"><h3>Pro</h3><div class="price num">29 <small>บาท/เดือน</small></div>
+      <div class="mu num" style="font-size:15px">หรือ 290 บาท/ปี ตกวันละไม่ถึง 1 บาท</div>
+      <ul><li>ทุกอย่างในรุ่นฟรี</li><li>อ่านสลิปอัตโนมัติไม่จำกัด</li><li>สแกนสลิปย้อนหลังทั้งอัลบั้ม</li><li>รับรายการจากแจ้งเตือนธนาคารและบัตร</li><li>กลุ่มเงินสูงสุด 4 กลุ่ม เพิ่มหมวดเอง</li><li>ใช้หลายเครื่อง สำรองไป Google Drive อัตโนมัติ</li></ul></div>
+  </div>
+  <p class="mu" style="margin-top:12px;font-size:15px">ทดลอง Pro ฟรี 22 วันบน Android เมื่อเข้าสู่ระบบ Google ไม่ต้องผูกบัตร หมดทดลองแล้วใช้ฟรีต่อได้ ข้อมูลอยู่ครบ ยกเลิก Pro ได้ทุกเมื่อใน Google Play</p>
+</div></section>
+
+<section id="join"><div class="wrap">
+  <div class="join">
+    <div style="flex:1 1 320px"><h2>สมัครทดสอบก่อนใคร</h2><p>เรากำลังหาผู้ทดสอบบน Android ใช้เวลาสมัครไม่ถึงนาที</p>
+      <ol class="jsteps"><li>ส่งอีเมลหัวข้อ "ขอเข้าทดสอบแอบจด" บอกรุ่นมือถือ</li><li>รับลิงก์ทดสอบจาก Google Play</li><li>ใช้จริง แล้วบอกเราว่าควรปรับอะไร</li></ol></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><a class="mail" href="mailto:hello@abbjod.com?subject=%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%9A%E0%B8%88%E0%B8%94" style="text-decoration:none">hello@abbjod.com</a><button class="btn" id="b-copy" type="button">คัดลอกอีเมล</button></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="head"><h2>คำถามที่พบบ่อย</h2></div>
+  <details><summary>แอปส่งข้อมูลของฉันออกไปไหนบ้าง</summary><p>รูปสลิปและรายการเงินอยู่ในเครื่องของคุณ สิ่งที่ออกจากเครื่องมีเฉพาะที่เขียนไว้ในหัวข้อ "สิ่งที่ออกจากเครื่อง มีเท่านี้" ด้านบน และรายละเอียดทั้งหมดจะอยู่ในนโยบายความเป็นส่วนตัว</p></details>
+  <details><summary>แอปขอสิทธิ์อะไรบ้าง</summary><p>ขอเฉพาะตอนคุณใช้ฟีเจอร์นั้น เช่น สิทธิ์ดูรูปเมื่อให้แอปอ่านสลิป และสิทธิ์อ่านการแจ้งเตือนเมื่อเปิดรับรายการจากแจ้งเตือนธนาคาร ไม่ให้สิทธิ์ก็ยังจดเองได้</p></details>
+  <details><summary>อ่านสลิปธนาคารไหนได้บ้าง</summary><p><span class="ph">[รายชื่อธนาคารและกระเป๋าเงินที่ผ่านทดสอบจริง รอจากรุ่นแอปล่าสุด]</span> เราเพิ่มรูปแบบใหม่จากสลิปจริงเท่านั้น ถ้าธนาคารของคุณยังอ่านไม่ได้ ส่งตัวอย่างมาที่ hello@abbjod.com</p></details>
+  <details><summary>ต้องสมัครบัญชีไหม</summary><p>ไม่ต้อง เปิดแอปแล้วใช้ได้เลย เข้าสู่ระบบ Google เฉพาะตอนอยากทดลอง Pro หรือใช้หลายเครื่อง</p></details>
+  <details><summary>ใช้ตอนไม่มีเน็ตได้ไหม</summary><p>จดและอ่านสลิปได้ เพราะทำในเครื่อง ส่วนการใช้หลายเครื่องจะซิงก์เมื่อกลับมาออนไลน์</p></details>
+  <details><summary>ปิดการส่งสถิติการใช้งานได้ไหม</summary><p>ได้ ไปที่ ตั้งค่า แล้วปิด "ส่งสถิติการใช้งาน" สถิตินี้ไม่มียอดเงิน ชื่อร้าน หรือชื่อผู้รับ</p></details>
+  <details><summary>เปลี่ยนมือถือแล้วข้อมูลหายไหม</summary><p>รุ่นฟรีสำรองเป็นไฟล์แล้วนำเข้าเครื่องใหม่ได้ Pro สำรองไป Google Drive ของคุณให้อัตโนมัติ</p></details>
+  <details><summary>ยกเลิก Pro อย่างไร</summary><p>ยกเลิกได้ใน Google Play &gt; การชำระเงินและการสมัครใช้บริการ หลังยกเลิกยังใช้รุ่นฟรีต่อได้ ข้อมูลอยู่ครบ</p></details>
+  <details><summary>แอบจดเกี่ยวข้องกับธนาคารไหม</summary><p>ไม่เกี่ยวข้องกับธนาคารใด แอบจดเป็นแอปช่วยจดและสรุปรายจ่าย ไม่ใช่คำแนะนำทางการเงิน</p></details>
+  <details id="delete"><summary>ลบบัญชีและข้อมูล</summary><p>ในแอป ไปที่ ตั้งค่า &gt; จัดการและลบข้อมูล &gt; ลบบัญชีและข้อมูล แล้วพิมพ์คำว่า "ลบ" เพื่อยืนยัน หรือส่งอีเมลถึง hello@abbjod.com หัวข้อ "ขอลบข้อมูลแอบจด" ผู้พัฒนาจะลบข้อมูลที่อยู่ในความควบคุมของผู้พัฒนาและแจ้งผลภายใน 30 วัน การลบบัญชีไม่ใช่การยกเลิก Pro ต้องยกเลิกที่ Google Play แยกต่างหาก</p></details>
+</div></section>
+
+<a class="sticky" href="#join">สมัครทดสอบก่อนใคร</a>
+
+<footer><div class="wrap">
+  <img src="img/logo.png" alt="" width="28" height="28"><span>แอบจด (ABBJOD)</span><span>ติดต่อ hello@abbjod.com</span><a href="#delete">ลบบัญชีและข้อมูล</a><span>สำหรับผู้ใช้อายุ 18 ปีขึ้นไป</span>
+</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('b-copy'),m=document.querySelector('.mail');
+  b.onclick=function(){var ok=function(){b.textContent='คัดลอกแล้ว'};
+    try{navigator.clipboard.writeText('hello@abbjod.com').then(ok,function(){sel()})}catch(e){sel()}
+    function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='เลือกข้อความแล้ว กดคัดลอกได้'}};
+})();
+</script>
 </body>
 </html>
