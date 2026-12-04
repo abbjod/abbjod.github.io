@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Dependencies, Build & Logs
+node_modules/
+dist/
+build/
+__pycache__/
+*.log
+
+# Secrets
+.env
+.env.*
